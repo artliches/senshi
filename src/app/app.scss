@@ -162,14 +162,18 @@
 }
 
 @media screen and (min-width: 375px) {
-    .senshi-header.iframe-app {
-        width: 95%;
+    .senshi-main-layout {
+        .senshi-header.iframe-app {
+            width: 95%;
+        }
     }
 }
 
 @media screen and (min-width: 768px) {
-    .senshi-header.iframe-app {
-        width: 100%;
+    .senshi-main-layout {
+        .senshi-header.iframe-app {
+            width: 100%;
+        }
     }
 }
 

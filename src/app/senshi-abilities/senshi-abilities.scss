@@ -7,7 +7,7 @@
 }
 
 .section-body.iframe-app {
-    width: 85%;
+    width: 90%;
 }
 
 @media screen and (min-width: 375px) {
@@ -27,12 +27,6 @@
         width: 100%;
     }
 }
-
-// @media screen and (min-width: 1024px) {
-//     .section-body.iframe-app {
-//         width: 100%;
-//     }
-// }
 
 .stats-section, .vitals-section {
     display: flex;
