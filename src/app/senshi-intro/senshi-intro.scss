@@ -11,6 +11,9 @@
     }
 }
 .section-body {
+    &.isInIFrame {
+        width: 95%;
+    }
     display: flex;
     justify-content: center;
     text-align: center;
@@ -27,6 +30,9 @@
 
 @media screen and (min-width: 768px) {
     .section-header {
+        width: 100%;
+    }
+    .section-body.isInIFrame {
         width: 100%;
     }
 }

@@ -8,7 +8,7 @@
                 {{ firstNameObj.descrip | uppercase }}
             </div> THE {{ currentJobName() | uppercase}}</h2>
     </header>
-    <div class="section-body">
+    <div [class]="{'isInIFrame': isInIFrame()}" class="section-body">
         <div>
             Carve your name into the endless night:
             <strong (click)="firstNameObj = reroll(firstNameArray, firstNameObj)" class="clickable shake">{{firstNameObj.descrip}}</strong>
