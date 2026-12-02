@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1796237743831,
+  "timestamp": 1796238781658,
   "index": "/senshi/index.csr.html",
   "assetGroups": [
     {
@@ -14,7 +14,7 @@
         "/senshi/favicon.ico",
         "/senshi/index.csr.html",
         "/senshi/index.html",
-        "/senshi/main-WIJA6Y4N.js",
+        "/senshi/main-S4AMKILV.js",
         "/senshi/manifest.webmanifest",
         "/senshi/styles-3TDWJLSG.css"
       ],
@@ -76,9 +76,9 @@
     "/senshi/icons/apple-touch-icon.png": "11a12d3f926d798d31ee2f065c480ffa4147afa0",
     "/senshi/icons/favicon-16x16.png": "379451b36ec4e487fe8c329cf6636d0acc8e3ea3",
     "/senshi/icons/favicon-32x32.png": "5ecc3c6aaa6241a0506225207b526e3c27858c41",
-    "/senshi/index.csr.html": "7303d3368e13c643a67fefc9dfe66805d18f639f",
-    "/senshi/index.html": "825bea231cb806895278252c9f32dd76346bb718",
-    "/senshi/main-WIJA6Y4N.js": "41b8f49571e5ef9dc1ed86ef71818aa437c1b71c",
+    "/senshi/index.csr.html": "353c0fcf5ff906976e67684b513ee0b9f0cc3a40",
+    "/senshi/index.html": "b73c11eb210148fb0cf416e600a5fb4658a0d41f",
+    "/senshi/main-S4AMKILV.js": "695ab3d4b2569224d8c0071fd82e72f2a3ba185d",
     "/senshi/manifest.webmanifest": "5b3afd1f5fc4c371ee722edb74899a540c5762a9",
     "/senshi/media/1550-6OZ4N3CA.ttf": "112a873edd999bf86896112bdc346c96d8499aea",
     "/senshi/media/Aquifer-QLY6TROL.ttf": "c8d7b542b1921f47a8dc8d942e210e29a77e121d",
