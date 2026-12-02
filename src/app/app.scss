@@ -98,6 +98,7 @@
             }
         }
     }
+
     .senshi-body-layout {
         .senshi-body {
             display: grid;
@@ -153,6 +154,22 @@
             flex-direction: column;
             gap: 0.5rem;
         }
+    }
+
+    .senshi-header.iframe-app {
+        width: 85%;
+    }
+}
+
+@media screen and (min-width: 375px) {
+    .senshi-header.iframe-app {
+        width: 95%;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .senshi-header.iframe-app {
+        width: 100%;
     }
 }
 
