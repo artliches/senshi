@@ -134,7 +134,7 @@
         text-align: center;
         font-size: 0.75rem;
         .buttons-layout {
-            place-self: center;
+            place-content: center;
             display: flex;
             gap: 1rem;
             &:nth-child(odd) {
