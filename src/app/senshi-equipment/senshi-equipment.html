@@ -9,7 +9,7 @@
             <div class="equipment-section-body">
                 <span>At the beginning of your journey, you possess only what you carry and you have</span>
                 <span class="backpack-descrip">
-                    <span (click)="rerollBackpack()" class="clickable shake">{{backpackObj.item}}</span>
+                    <span #rerollAllButton (click)="rerollBackpack()" class="clickable shake">{{backpackObj.item}}</span>
                     <span class="descrip-break">{{backpackObj.descrip}}.</span>
                 </span>
             </div>

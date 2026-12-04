@@ -1,7 +1,9 @@
-import { Component, effect, inject, input } from '@angular/core';
+import { AfterViewInit, Component, effect, ElementRef, inject, input, PLATFORM_ID, viewChild } from '@angular/core';
 import { RandomNumber } from '../random-number';
 import { AbililtyValuesObj, ArmorObj, ScrollsObj, StartingEquipmentObj } from '../../../public/assets/models/senshi-interfaces';
 import { ARMORS, BACKPACK, ITEMS, SHINTAI_TEXTS, UNSEEN_TEXTS, WEAPONS } from '../../../public/assets/senshi.constants';
+import { interval, takeUntil, timer } from 'rxjs';
+import { isPlatformBrowser } from '@angular/common';
 
 @Component({
   selector: 'app-senshi-equipment',
@@ -9,8 +11,13 @@ import { ARMORS, BACKPACK, ITEMS, SHINTAI_TEXTS, UNSEEN_TEXTS, WEAPONS } from '.
   templateUrl: './senshi-equipment.html',
   styleUrl: './senshi-equipment.scss',
 })
-export class SenshiEquipment {
+export class SenshiEquipment implements AfterViewInit{
   private randomNumberService = inject(RandomNumber);
+  private platformId = inject(PLATFORM_ID);
+
+  isFirefox = isPlatformBrowser(this.platformId) && 
+    navigator.userAgent.toLowerCase().includes('firefox');
+  rerollAllButtonEl = viewChild.required<ElementRef<HTMLElement>>('rerollAllButton');
 
   isSumoSignal = input<boolean>();
   currentJobAbilityValues = input.required<AbililtyValuesObj[]>();
@@ -39,6 +46,17 @@ export class SenshiEquipment {
         this.getAbilityValuesAndAddModifiers();
       }
     });
+  }
+
+  ngAfterViewInit(): void {
+    if (this.isFirefox) {
+      interval(1000).pipe(takeUntil(timer(4600))).subscribe({
+        next: (count) => {
+          console.log(count);
+          this.rerollAllButtonEl().nativeElement.click();
+        }
+      });
+    }
   }
 
   private getAbilityValuesAndAddModifiers() {
